@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sujitha Senthil | MCA Student &amp; Aspiring Java Developer</title>
+<meta name="description" content="Portfolio of Sujitha Senthil, an MCA student and aspiring Java Developer from Nagapattinam, Tamil Nadu. Java, MySQL, JDBC, Spring Boot, Python and Flask projects.">
+<meta name="author" content="Sujitha Senthil">
+<meta property="og:title" content="Sujitha Senthil | Aspiring Java Developer">
+<meta property="og:description" content="MCA student building practical applications in Java, MySQL and embedded systems.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0a1128">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>👩‍💻</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0a1128;--bg2:#0f1a3a;--card:rgba(255,255,255,.05);--bd:rgba(255,255,255,.1);--tx:#f4f6ff;--mu:#a9b3d6;--pu:#8b5cf6;--cy:#22d3ee;--grad:linear-gradient(135deg,#8b5cf6,#22d3ee);--r:18px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--tx);line-height:1.7;overflow-x:hidden;
+background-image:radial-gradient(900px 500px at 85% -5%,rgba(139,92,246,.22),transparent),radial-gradient(700px 500px at -5% 35%,rgba(34,211,238,.1),transparent)}
+h1,h2,h3{font-family:Poppins,Inter,sans-serif;line-height:1.2}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:auto;padding:0 22px}
+section{padding:92px 0}
+.grad{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.skip{position:absolute;left:-999px;top:8px;background:#fff;color:#000;padding:8px 14px;border-radius:8px;z-index:200}.skip:focus{left:8px}
+:focus-visible{outline:2px solid var(--cy);outline-offset:3px;border-radius:6px}
+header{position:fixed;inset:0 0 auto;z-index:100;backdrop-filter:blur(14px);background:rgba(10,17,40,.72);border-bottom:1px solid var(--bd)}
+nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{font:700 1.2rem Poppins}
+.links{display:flex;gap:26px;list-style:none}
+.links a{color:var(--mu);font-size:.92rem;font-weight:500;transition:.2s}.links a:hover,.links a.on{color:#fff}
+.burger{display:none;background:none;border:1px solid var(--bd);border-radius:10px;width:44px;height:44px;cursor:pointer;color:#fff;font-size:1.3rem}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 26px;border-radius:999px;font-weight:600;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:.25s}
+.btn.p{background:var(--grad);color:#08102a;box-shadow:0 10px 30px rgba(139,92,246,.35)}.btn.p:hover{transform:translateY(-3px)}
+.btn.o{border-color:var(--bd);background:var(--card)}.btn.o:hover{border-color:var(--cy);transform:translateY(-3px)}
+.hero{min-height:100vh;display:flex;align-items:center;padding-top:110px}
+.hero .wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:50px;align-items:center}
+.hi{color:var(--cy);font-weight:600;letter-spacing:.04em}
+.hero h1{font-size:clamp(2.2rem,5.5vw,3.8rem);margin:8px 0 12px}
+.role{font:600 clamp(1.05rem,2.2vw,1.35rem) Poppins;color:#d9defa;margin-bottom:16px}
+.tag{color:var(--mu);max-width:520px;margin-bottom:28px}
+.cta,.soc{display:flex;flex-wrap:wrap;gap:14px}.soc{margin-top:26px}
+.soc a{color:var(--mu);border:1px solid var(--bd);padding:8px 16px;border-radius:999px;font-size:.88rem;transition:.2s}.soc a:hover{color:#fff;border-color:var(--pu)}
+.photo{justify-self:center;position:relative;width:min(340px,80vw);aspect-ratio:4/5}
+.photo::before{content:"";position:absolute;inset:-14px;border-radius:34px;background:var(--grad);opacity:.35;filter:blur(30px)}
+.frame{position:relative;width:100%;height:100%;border-radius:28px;padding:4px;background:var(--grad);box-shadow:0 30px 70px rgba(0,0,0,.5);animation:float 6s ease-in-out infinite}
+.frame>*{width:100%;height:100%;border-radius:25px;object-fit:cover;object-position:50% 12%;display:block;background:var(--bg2)}
+.mono{display:grid;place-items:center;font:700 5rem Poppins}
+@keyframes float{50%{transform:translateY(-10px)}}
+.sh{margin-bottom:46px}.sh small{color:var(--cy);font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:.78rem}
+.sh h2{font-size:clamp(1.7rem,3.5vw,2.4rem);margin-top:6px}
+.sh h2::after{content:"";display:block;width:60px;height:4px;border-radius:4px;background:var(--grad);margin-top:14px}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:var(--r);padding:26px;backdrop-filter:blur(10px);transition:.3s}
+.card:hover{transform:translateY(-6px);border-color:rgba(139,92,246,.6);box-shadow:0 18px 40px rgba(0,0,0,.35)}
+.about{display:grid;grid-template-columns:1.4fr 1fr;gap:34px;align-items:start}
+.about p{color:#cdd4f0;margin-bottom:14px}
+.facts{list-style:none;display:grid;gap:14px}.facts span{display:block;color:var(--mu);font-size:.8rem;text-transform:uppercase;letter-spacing:.08em}
+.grid{display:grid;gap:22px}.g3{grid-template-columns:repeat(3,1fr)}.g2{grid-template-columns:repeat(2,1fr)}
+.card h3{font-size:1.05rem;margin-bottom:14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font-size:.82rem;padding:5px 13px;border-radius:999px;background:rgba(139,92,246,.15);border:1px solid rgba(139,92,246,.35);color:#e4dcff}
+.chip.c{background:rgba(34,211,238,.1);border-color:rgba(34,211,238,.35);color:#cffafe}
+.proj .ico{font-size:2rem;margin-bottom:10px}
+.proj p{color:var(--mu);margin:8px 0 14px}
+.proj ul{list-style:none;margin-bottom:16px}.proj li{padding-left:22px;position:relative;color:#cdd4f0;font-size:.93rem}
+.proj li::before{content:"▹";position:absolute;left:0;color:var(--cy)}
+.tl{position:relative;padding-left:30px;border-left:2px solid rgba(139,92,246,.4);display:grid;gap:22px}
+.tl .card{position:relative}.tl .card::before{content:"";position:absolute;left:-39px;top:30px;width:16px;height:16px;border-radius:50%;background:var(--grad);box-shadow:0 0 0 5px var(--bg)}
+.tl small,.meta{color:var(--cy);font-size:.85rem;font-weight:600}.tl p{color:var(--mu)}
+.cert{display:flex;gap:14px;align-items:flex-start}.cert b{font-size:1.5rem}.cert p{color:var(--mu);font-size:.88rem}
+.contact{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}
+.contact a.card{display:block}.contact span{color:var(--mu);font-size:.85rem}.contact b{display:block;word-break:break-word}
+footer{border-top:1px solid var(--bd);padding:30px 0;text-align:center;color:var(--mu);font-size:.9rem}
+#top{position:fixed;right:20px;bottom:20px;width:46px;height:46px;border-radius:50%;border:0;background:var(--grad);color:#08102a;font-size:1.2rem;font-weight:700;cursor:pointer;opacity:0;pointer-events:none;transition:.3s;z-index:90}
+#top.show{opacity:1;pointer-events:auto}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .7s,transform .7s}.rv.in{opacity:1;transform:none}
+[hidden]{display:none!important}
+@media(max-width:900px){.g3{grid-template-columns:repeat(2,1fr)}.about{grid-template-columns:1fr}}
+@media(max-width:760px){
+.burger{display:block}
+.links{position:absolute;top:68px;left:0;right:0;flex-direction:column;gap:0;background:rgba(10,17,40,.97);border-bottom:1px solid var(--bd);max-height:0;overflow:hidden;transition:max-height .35s}
+.links.open{max-height:420px}.links a{display:block;padding:15px 22px}
+.hero .wrap{grid-template-columns:1fr;text-align:center}.photo{order:-1}.tag{margin-inline:auto}.cta,.soc{justify-content:center}
+.g3,.g2{grid-template-columns:1fr}section{padding:70px 0}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap"><nav aria-label="Main">
+<a class="logo" href="#home"><span class="grad">Sujitha</span> Senthil</a>
+<button class="burger" id="burger" aria-label="Toggle menu" aria-expanded="false" aria-controls="links">☰</button>
+<ul class="links" id="links">
+<li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#skills">Skills</a></li><li><a href="#projects">Projects</a></li><li><a href="#education">Education</a></li><li><a href="#internship">Internship</a></li><li><a href="#certs">Certifications</a></li><li><a href="#contact">Contact</a></li>
+</ul></nav></div></header>
+
+<main id="main">
+<section class="hero" id="home"><div class="wrap">
+<div>
+<p class="hi">Hello, I'm</p>
+<h1><span class="grad">Sujitha Senthil</span></h1>
+<p class="role">MCA Student | Aspiring Java Developer</p>
+<p class="tag">Building practical applications and developing my skills in software engineering.</p>
+<div class="cta">
+<a class="btn p" href="Sujitha_Senthil_Resume.pdf" download>⬇ Download Resume</a>
+<a class="btn o" href="#projects">View My Projects</a>
+</div>
+<div class="soc">
+<a href="https://www.linkedin.com/in/sujitha-senthil-27suji05" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+<a href="https://github.com/SujiSenthil10" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+</div></div>
+<div class="photo"><div class="frame">
+<img id="pimg" src="assets/profile.jpg" alt="Portrait of Sujitha Senthil" width="340" height="425" fetchpriority="high">
+<div class="mono grad" id="pmono" hidden aria-hidden="true">SS</div>
+</div></div>
+</div></section>
+
+<section id="about"><div class="wrap">
+<div class="sh rv"><small>About Me</small><h2>Who I Am</h2></div>
+<div class="about rv">
+<div>
+<p>I'm a Master of Computer Applications (MCA) student at E.G.S. Pillay Engineering College, Nagapattinam, building on a Bachelor of Computer Applications (BCA) degree completed with a CGPA of 8.5/10.</p>
+<p>My technical foundation covers Core Java, MySQL and JDBC, along with Python, Flask and Spring Boot. I enjoy applying data structures and object-oriented design to build practical applications, from my NLP-focused undergraduate project to an Arduino-based safety device.</p>
+<p>I'm seeking an entry-level Java Developer role where I can contribute, keep learning and grow as a software engineer.</p>
+</div>
+<ul class="facts card">
+<li><span>Location</span>Nagapattinam, Tamil Nadu, India</li>
+<li><span>Currently</span>Pursuing MCA</li>
+<li><span>UG CGPA</span>8.5 / 10</li>
+<li><span>Objective</span>Entry-Level Java Developer</li>
+</ul></div></div></section>
+
+<section id="skills"><div class="wrap">
+<div class="sh rv"><small>Technical Skills</small><h2>What I Work With</h2></div>
+<div class="grid g3" id="skillgrid"></div>
+</div></section>
+
+<section id="projects"><div class="wrap">
+<div class="sh rv"><small>Projects</small><h2>Things I've Built</h2></div>
+<div class="grid g2">
+<article class="card proj rv"><div class="ico" aria-hidden="true">🎓</div><h3>Crowdsourcing Platform for Teachers Using NLP Taskforce</h3>
+<p class="meta" style="margin:4px 0 0">UG Final-Year Project</p>
+<p>NLP-based platform for task classification, summarization and grading support to reduce teachers' manual workload.</p>
+<div class="chips"><span class="chip">NLP</span><span class="chip">Text Classification</span><span class="chip">Summarization</span></div></article>
+<article class="card proj rv"><div class="ico" aria-hidden="true">🦺</div><h3>Safety Vest with Alert Indicator</h3>
+<p>Smart safety vest with real-time sound monitoring and GSM-based emergency alerts.</p>
+<div class="chips"><span class="chip c">Arduino</span><span class="chip c">Embedded C/C++</span><span class="chip c">GSM</span><span class="chip c">Microphone Sensor</span></div></article>
+</div></div></section>
+
+<section id="education"><div class="wrap">
+<div class="sh rv"><small>Education</small><h2>Academic Journey</h2></div>
+<div class="tl">
+<div class="card rv"><small>Currently Pursuing</small><h3>Master of Computer Applications (MCA)</h3><p>E.G.S. Pillay Engineering College, Nagapattinam</p></div>
+<div class="card rv"><small>2023 – 2026 · CGPA 8.5/10</small><h3>Bachelor of Computer Applications (BCA)</h3><p>E.G.S. Pillay Arts &amp; Science College, Nagapattinam</p></div>
+<div class="card rv"><small>2022 – 2023</small><h3>Higher Secondary</h3><p>Valivalam Desikar Higher Secondary School</p></div>
+</div></div></section>
+
+<section id="internship"><div class="wrap">
+<div class="sh rv"><small>Internship</small><h2>Experience</h2></div>
+<div class="card rv"><span class="meta">06 April 2026 – 19 April 2026</span><h3 style="margin:6px 0">Graphic Designer Intern</h3><p style="color:var(--mu)">InAmigos Foundation, Bilaspur</p></div>
+</div></section>
+
+<section id="certs"><div class="wrap">
+<div class="sh rv"><small>Certifications &amp; Achievements</small><h2>Recognition</h2></div>
+<div class="grid g3" id="certgrid"></div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+<div class="sh rv"><small>Contact</small><h2>Let's Connect</h2></div>
+<p class="rv" style="color:var(--mu);margin-bottom:26px;max-width:560px">I'm open to entry-level Java Developer opportunities. Feel free to reach out.</p>
+<div class="contact">
+<a class="card rv" id="cmail" href="#" hidden><span>Email</span><b></b></a>
+<a class="card rv" id="cphone" href="#" hidden><span>Phone</span><b></b></a>
+<a class="card rv" href="https://www.linkedin.com/in/sujitha-senthil-27suji05" target="_blank" rel="noopener noreferrer"><span>LinkedIn</span><b>sujitha-senthil-27suji05</b></a>
+<a class="card rv" href="https://github.com/SujiSenthil10" target="_blank" rel="noopener noreferrer"><span>GitHub</span><b>SujiSenthil10</b></a>
+</div></div></section>
+</main>
+
+<footer><div class="wrap">© <span id="yr"></span> Sujitha Senthil · MCA Student &amp; Aspiring Java Developer</div></footer>
+<button id="top" aria-label="Back to top">↑</button>
+
+<script>
+/* ---- EDIT THESE TWO LINES: shown only when filled in ---- */
+const EMAIL = "";   // e.g. "yourname@gmail.com"
+const PHONE = "";   // e.g. "+919876543210"
+
+const skills=[
+["Programming Languages",["Java","Python"],0],
+["Core Java",["OOP","Exception Handling","Collections","Multithreading"],1],
+["Database",["MySQL","SQL","JDBC"],0],
+["Web Technologies",["HTML5","CSS3","Bootstrap"],1],
+["Frameworks",["Spring Boot","Flask"],0],
+["Tools",["Eclipse","IntelliJ IDEA","Visual Studio Code","Git","GitHub"],1],
+["Data Structures & Algorithms",["Arrays","Linked Lists","Stacks","Queues","Searching and Sorting"],0]];
+const certs=[
+["🎓","TCS iON Career Edge – Young Professional","2025"],
+["☕","Fundamentals of Java Programming","Coursera · 11 July 2025"],
+["📜","Certificate of Registration of Design","The Patent Office, Government of India · 27 January 2026"],
+["🛠","90-Hour Skills Development Program","Infoziant"],
+["🔬","Intelligent Systems & Information Technology Workshop","2025"]];
+const esc=s=>s.replace(/&/g,"&amp;");
+document.getElementById("skillgrid").innerHTML=skills.map(([t,l,c])=>`<div class="card rv"><h3>${esc(t)}</h3><div class="chips">${l.map(x=>`<span class="chip${c?" c":""}">${esc(x)}</span>`).join("")}</div></div>`).join("");
+document.getElementById("certgrid").innerHTML=certs.map(([i,t,d])=>`<div class="card cert rv"><b aria-hidden="true">${i}</b><div><h3 style="margin-bottom:4px">${esc(t)}</h3><p>${esc(d)}</p></div></div>`).join("");
+if(EMAIL){const a=document.getElementById("cmail");a.hidden=false;a.href="mailto:"+EMAIL;a.querySelector("b").textContent=EMAIL}
+if(PHONE){const a=document.getElementById("cphone");a.hidden=false;a.href="tel:"+PHONE.replace(/\s/g,"");a.querySelector("b").textContent=PHONE}
+const img=document.getElementById("pimg");
+img.onerror=()=>{img.hidden=true;document.getElementById("pmono").hidden=false};
+const bg=document.getElementById("burger"),ln=document.getElementById("links");
+bg.onclick=()=>{const o=ln.classList.toggle("open");bg.setAttribute("aria-expanded",o)};
+ln.querySelectorAll("a").forEach(a=>a.onclick=()=>{ln.classList.remove("open");bg.setAttribute("aria-expanded",false)});
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target)}}),{threshold:.12});
+document.querySelectorAll(".rv").forEach(el=>io.observe(el));
+const topBtn=document.getElementById("top");topBtn.onclick=()=>scrollTo({top:0,behavior:"smooth"});
+const secs=[...document.querySelectorAll("main section")],nl=[...ln.querySelectorAll("a")];
+addEventListener("scroll",()=>{topBtn.classList.toggle("show",scrollY>500);let c=secs[0].id;secs.forEach(s=>{if(scrollY>=s.offsetTop-120)c=s.id});nl.forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#"+c))},{passive:true});
+document.getElementById("yr").textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
